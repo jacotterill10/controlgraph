@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ControlGraph / Continuous assurance</title>
+<link rel="stylesheet" href="/assets/styles.css"><script defer src="/assets/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to workspace</a>
+<div class="shell">
+<aside class="rail">
+<a class="wordmark" href="#overview" aria-label="ControlGraph overview"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Control<span class="mark-accent">Graph</span><small>CONTINUOUS ASSURANCE</small></span></a>
+<nav aria-label="Workspace navigation">
+<p class="nav-label">MONITOR</p>
+<a href="#overview" data-view="overview"><span class="nav-icon">▦</span> Posture overview</a>
+<a href="#controls" data-view="controls"><span class="nav-icon">≡</span> Control catalogue</a>
+<a href="#evidence" data-view="evidence"><span class="nav-icon">◉</span> Evidence vault</a>
+<a href="#findings" data-view="findings"><span class="nav-icon">◈</span> Findings register <span id="nav-count" class="nav-count"></span></a>
+<p class="nav-label">ASSURE</p>
+<a href="#mapping" data-view="mapping"><span class="nav-icon">▥</span> Framework coverage</a>
+<a href="#exceptions" data-view="exceptions"><span class="nav-icon">◇</span> Exception register</a>
+<a href="#analysis" data-view="analysis"><span class="nav-icon">✳</span> Advisory reviews</a>
+<p class="nav-label">SYSTEM</p>
+<a href="#audit" data-view="audit"><span class="nav-icon">⌘</span> Audit &amp; integrations</a>
+</nav>
+<div class="rail-foot"><div class="live-label"><span class="dot"></span> LOCAL API</div><p>Persistent SQLite evidence and assessment history. Independent prototype.</p><a class="source-link" href="/api/docs" target="_blank" rel="noopener">API documentation ↗</a></div>
+</aside>
+<div class="workspace">
+<header class="mast"><div class="breadcrumb"><span>Workspace</span><span class="slash">/</span><span id="breadcrumb">Posture overview</span></div><div class="mast-right"><span class="environment" id="environment">LOCAL DATABASE</span><span class="version" id="role">Connecting</span><button class="btn secondary" id="key-button">API key</button><button class="btn secondary" id="refresh">Refresh ↺</button></div></header>
+<main id="main" tabindex="-1"><p class="main-status">Connecting to ControlGraph…</p></main>
+<footer class="footer"><span>ControlGraph · James Cotterill</span><span>v1.0.0 · Local research prototype</span></footer>
+</div></div>
+<dialog id="key-dialog" class="modal"><form id="key-form"><h2>Connect to ControlGraph</h2><p class="muted">Enter the configured role key, or leave it blank for local demonstration mode. Keys stay in memory only.</p><div class="field"><label for="api-key">Role API key</label><input id="api-key" type="password" autocomplete="off"></div><div class="head-actions"><button class="btn" type="submit">Connect</button><button class="btn secondary" type="button" id="close-key">Cancel</button></div></form></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+</body></html>
